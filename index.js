@@ -67,7 +67,7 @@ setInterval(() => {
     }
 }, 30_000) // check every 30 seconds
 
-let phoneNumber = "263718544944"
+let phoneNumber = "263771912275"
 let owner = JSON.parse(fs.readFileSync('./data/owner.json'))
 
 global.botname = "zᥱr᥆ᑲᥙg"
